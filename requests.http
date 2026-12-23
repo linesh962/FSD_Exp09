@@ -1,0 +1,19 @@
+GET http://localhost:8080/api/products
+
+###
+GET http://localhost:8080/api/products/1
+
+###
+POST http://localhost:8080/api/products
+Content-Type: application/json
+
+{ "name": "Mouse", "price": 700 }
+
+###
+POST http://localhost:8080/api/products
+Content-Type: application/json
+
+{ "price": 700 }
+
+###
+GET http://localhost:8080/api/products/99
